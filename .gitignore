@@ -46,3 +46,6 @@ image/brand/logos/monogram-navy-on-gold.png
 # Piezas de marketing (impreso, tarjeta) no usadas en el sitio
 image/brand/marketing/flyer-imprimir.jpg
 image/brand/marketing/tp-resmor-02.jpg
+
+# Output del build de Vercel (vercel.json)
+dist/
