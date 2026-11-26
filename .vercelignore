@@ -1,0 +1,19 @@
+# Archivos del repo que NO se publican en Vercel.
+# Equivale al rsync --exclude del workflow de GitHub Pages.
+# No excluir package.json, package-lock.json ni scss/: el build (npm run build-css) los necesita.
+
+# Respaldos y documentos internos
+proyecto-resmor.rar
+wireframe.pdf
+font-family.txt
+
+# Submódulo legacy (gitlink vacío)
+resmortransportes.githut.io/
+
+# CI de GitHub Pages
+.github/
+.nojekyll
+
+# Source maps y config de editor
+css/*.map
+css/workspace.code-workspace
